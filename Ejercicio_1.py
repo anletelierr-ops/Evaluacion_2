@@ -28,8 +28,8 @@ while True:
 
         if tramo in ["A", "B"]:
             descuento_despacho += 0.10
-        if edad >= 55:
-            descuento_despacho += 0.05
+            if edad >= 55:
+              descuento_despacho += 0.05
 
         valor_medicamentos = int(PRECIO_MEDS_BASE * (1 - descuento_meds))
         valor_despacho = int(PRECIO_DESPACHO_BASE * (1 - descuento_despacho))
